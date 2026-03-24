@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Block Drop - Puzzle Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="header-left">
+        <div class="score-box">
+          <span class="score-label">SCORE</span>
+          <span class="score-value" id="score">0</span>
+        </div>
+      </div>
+      <div class="header-center">
+        <h1 class="title">Block<span>Drop</span></h1>
+      </div>
+      <div class="header-right">
+        <div class="score-box">
+          <span class="score-label">BEST</span>
+          <span class="score-value" id="best-score">0</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div id="combo-display" class="combo-display hidden"></div>
+
+      <div id="grid-container">
+        <div id="grid"></div>
+      </div>
+
+      <div id="pieces-area">
+        <div class="piece-slot" id="slot-0"></div>
+        <div class="piece-slot" id="slot-1"></div>
+        <div class="piece-slot" id="slot-2"></div>
+      </div>
+    </main>
+
+    <!-- Game Over Overlay -->
+    <div id="game-over-overlay" class="overlay hidden">
+      <div class="overlay-box">
+        <h2>Game Over</h2>
+        <div class="overlay-score-row">
+          <span>Score</span>
+          <span id="final-score">0</span>
+        </div>
+        <div class="overlay-score-row">
+          <span>Best</span>
+          <span id="final-best">0</span>
+        </div>
+        <button id="restart-btn" class="btn-primary">Play Again</button>
+      </div>
+    </div>
+
+    <!-- Ghost cell tooltip -->
+    <div id="ghost-invalid" class="ghost-invalid hidden">Can't place here</div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
